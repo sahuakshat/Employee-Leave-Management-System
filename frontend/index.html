@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ELMS · Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">EL</div>
+      <div>
+        <div style="font-weight:700">Employee Leave</div>
+        <div style="font-size:12px;opacity:0.9">Management System</div>
+      </div>
+    </div>
+    <div style="opacity:0.9;font-size:14px">Build better leave workflows ✨</div>
+  </header>
+
+  <main class="container">
+    <section class="login-card card">
+      <h2>Sign in</h2>
+      <form id="loginForm" class="form">
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required />
+        </div>
+
+        <div class="form-row">
+          <label for="role">Role</label>
+          <select id="role" name="role" required>
+            <option value="employee">Employee</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+      <p class="footer-note">Use admin@company.com / admin123 or john@company.com / john123</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

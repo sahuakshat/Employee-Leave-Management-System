@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ELMS · Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">EL</div>
+      <div>
+        <div style="font-weight:700">Admin Panel</div>
+        <div style="font-size:12px;opacity:0.9">Manage leave requests</div>
+      </div>
+    </div>
+
+    <div class="user-actions">
+      <div id="adminName" style="font-weight:600"></div>
+      <button class="small-btn" id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="topbar">
+      <h3>Pending Leave Requests</h3>
+    </div>
+
+    <div id="adminCard" class="card">
+      <table id="adminTable">
+        <thead>
+          <tr><th>Employee</th><th>From</th><th>To</th><th>Type</th><th>Reason</th><th>Status</th><th>Action</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
